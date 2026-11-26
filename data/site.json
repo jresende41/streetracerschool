@@ -1,0 +1,33 @@
+{
+  "brand": "Street Racer School",
+  "domain": "https://www.streetracer.com.br",
+  "calendar": "https://streetracer.centrix.app.br/",
+  "instagram": "https://www.instagram.com/streetracerschool/",
+  "whatsapp": "5511989488097",
+  "email": "projetostreetrcer@gmail.com",
+  "legacyStudent": "https://code.meu-cloud.com/streetrace/cProdutos.aspx",
+  "legacyShop": "https://www.streetracer.com.br/product-page/camisetamasculina-racer-1",
+  "gaId": "",
+  "turnstileSiteKey": "",
+  "googleVerification": "",
+  "bingVerification": "",
+  "indexNowKey": "",
+  "privacyController": "",
+  "privacyEmail": "",
+  "approvedBrandAssets": false,
+  "approvedContent": false,
+  "approvedMigration": false,
+  "photos": {
+    "hero": "",
+    "juliana": "",
+    "adelino": "",
+    "logo": ""
+  },
+  "photoReferences": {
+    "hero": "https://static.wixstatic.com/media/ddbb1d_a1a9586c61c9433a8093b0e3ac7fe468~mv2.jpg",
+    "juliana": "https://static.wixstatic.com/media/ddbb1d_df160c06ab47438bbb596f19fda7094a~mv2.jpg",
+    "adelino": "https://static.wixstatic.com/media/ddbb1d_bc00be1b7c1b434dbe39c6757dd74984~mv2.jpg",
+    "logo": "https://static.wixstatic.com/media/ddbb1d_7fb2251c263740179d3064d991579123~mv2.png"
+  },
+  "approvedPrivacyPolicy": false
+}

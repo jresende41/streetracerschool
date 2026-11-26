@@ -1,0 +1,14 @@
+{
+  "name": "street-racer-school",
+  "version": "2.1.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 scripts/build.py",
+    "dev": "python3 -m http.server 8080 --directory public",
+    "test": "node --test tests/contact.test.cjs && python3 tests/static.py",
+    "release:check": "python3 scripts/release_check.py"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "source": "https://streetracer.centrix.app.br/",
+  "consultedAt": "2026-11-24T09:22:00-03:00",
+  "verifiedLive": false,
+  "events": [
+    {"id":"limeira-2026-12-13-curso", "title":"Curso de Pilotagem", "kind":"curso", "city":"Limeira", "date":"2026-12-13", "start":"08:00", "end":"17:00", "price":390, "url":"https://streetracer.centrix.app.br/"},
+    {"id":"limeira-2026-12-13-clinica", "title":"Clínica de Pilotagem", "kind":"clinica", "city":"Limeira", "date":"2026-12-13", "start":"08:00", "end":"17:00", "price":200, "url":"https://streetracer.centrix.app.br/"}
+  ]
+}
